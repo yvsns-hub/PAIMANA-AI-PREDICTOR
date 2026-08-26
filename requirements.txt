@@ -1,0 +1,16 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Deep Learning
+# tensorflow
+# torch
+
+# API
+# fastapi
+# uvicorn
+
+# Utilities
+python-dotenv
+requests
